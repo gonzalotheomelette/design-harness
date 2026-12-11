@@ -56,8 +56,10 @@ while IFS=$'\t' read -r project extras || [ -n "$project" ]; do
   if [ ! -d "$project" ]; then echo "Skipping $project: no such folder" >&2; continue; fi
   echo "$project"
   cd "$project" || continue
-  read -r -a extra <<< "${extras:-}"
-  want=("${core[@]}" "${extra[@]}")
+  want=("${core[@]}")
+  # Word splitting is the point here: extras are space-separated plugin names. (macOS bash 3.2 rejects an empty
+  # array under set -u, so no intermediate array.)
+  [ -n "${extras:-}" ] && want+=(${extras})
   for p in "${want[@]}"; do ensure "$p" local; done
   # Uninstall what this marketplace installed here but the project no longer gets.
   for id in $(claude plugin list --json 2>/dev/null | python3 -I -c '
