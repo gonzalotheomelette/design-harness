@@ -63,26 +63,27 @@
     {
       "name": "emil-design-engineering",
       "source": {
-        "source": "url",
+        "source": "git-subdir",
         "url": "https://github.com/emilkowalski/skills.git",
+        "path": "skills",
         "sha": "a81dbca07f2217b7103e510c0f13f8d5b017afc9"
       },
       "strict": false,
       "skills": [
-        "./skills/animate",
-        "./skills/animation-performance",
-        "./skills/animation-vocabulary",
-        "./skills/apple-design",
-        "./skills/ask-sonner",
-        "./skills/break-ui",
-        "./skills/emil-design-eng",
-        "./skills/find-animation-opportunities",
-        "./skills/improve-animations",
-        "./skills/mobile-native",
-        "./skills/pick-ui-library",
-        "./skills/prototype",
-        "./skills/remove-animations",
-        "./skills/review-animations"
+        "./animate",
+        "./animation-performance",
+        "./animation-vocabulary",
+        "./apple-design",
+        "./ask-sonner",
+        "./break-ui",
+        "./emil-design-eng",
+        "./find-animation-opportunities",
+        "./improve-animations",
+        "./mobile-native",
+        "./pick-ui-library",
+        "./prototype",
+        "./remove-animations",
+        "./review-animations"
       ],
       "description": "Emil Kowalski's design-engineering skills (MIT), 14 of 16: animate, review-animations, improve-animations, animation-performance, find and remove animations, apple-design, mobile-native, break-ui (worst-case data), prototype (variants behind a picker), pick-ui-library, ask-sonner. Left out: write-swift and animate-expo, since no project is native.",
       "category": "motion"
