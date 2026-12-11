@@ -33,8 +33,8 @@
     {
       "name": "modern-web-guidance",
       "source": {
-        "source": "github",
-        "repo": "GoogleChrome/modern-web-guidance",
+        "source": "url",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance.git",
         "sha": "4f2b13e25c5815b3f080ca0d983e828d96561a0f"
       },
       "description": "Google Chrome's guides to what the web platform now does natively (dialogs, styled selects, anchor positioning, view transitions). Measured by its authors at +27 to +34 points on their task suite.",
@@ -49,52 +49,53 @@
         "sha": "07274a3b3dba5f6a311186ddaf65765d94f78cec"
       },
       "skills": [
-        "./video-to-superprompt",
         "./audit-reference-originality"
       ],
-      "description": "Two of Meng To's skills (MIT) for working from references: video-to-superprompt turns a screen recording into a section-by-section build prompt (needs ffmpeg), and audit-reference-originality compares a build with its references for copied text, files, numbers, imagery and motion, each red flag citing both sides, with a read-only inventory script.",
+      "description": "Meng To's audit-reference-originality (MIT): compares a build with the references it drew on and flags copied text, files, numbers, imagery and motion, each red flag citing both sides, with a read-only inventory script. The last step of reference-research.",
+      "category": "design"
+    },
+    {
+      "name": "reference-research",
+      "source": "./plugins/reference-research",
+      "description": "Omelette's own skill for the references step: picks where to look by the kind of surface (Mobbin for product UI, curated galleries for marketing sites), shows references one at a time for a yes or no, asks before every Mobbin search, and ends with audit-reference-originality once something is built.",
       "category": "design"
     },
     {
       "name": "emil-design-engineering",
       "source": {
-        "source": "github",
-        "repo": "emilkowalski/skills",
+        "source": "git-subdir",
+        "url": "https://github.com/emilkowalski/skills.git",
+        "path": "skills",
         "sha": "a81dbca07f2217b7103e510c0f13f8d5b017afc9"
       },
       "strict": false,
-      "description": "Emil Kowalski's design-engineering skills: animate, review-animations, break-ui (worst-case data), prototype (variants behind a picker), mobile-native. The repo's whole skills folder loads, including a few platform skills (Expo, Swift).",
+      "skills": [
+        "./animate",
+        "./animation-performance",
+        "./animation-vocabulary",
+        "./apple-design",
+        "./ask-sonner",
+        "./break-ui",
+        "./emil-design-eng",
+        "./find-animation-opportunities",
+        "./improve-animations",
+        "./mobile-native",
+        "./pick-ui-library",
+        "./prototype",
+        "./remove-animations",
+        "./review-animations"
+      ],
+      "description": "Emil Kowalski's design-engineering skills (MIT), 14 of 16: animate, review-animations, improve-animations, animation-performance, find and remove animations, apple-design, mobile-native, break-ui (worst-case data), prototype (variants behind a picker), pick-ui-library, ask-sonner. Left out: write-swift and animate-expo, since no project is native.",
       "category": "motion"
     },
     {
       "name": "gsap-skills",
       "source": {
-        "source": "github",
-        "repo": "greensock/gsap-skills",
+        "source": "url",
+        "url": "https://github.com/greensock/gsap-skills.git",
         "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760"
       },
       "description": "GreenSock's official GSAP skills (MIT): core, timelines, ScrollTrigger, plugins (SplitText, MorphSVG, Flip, DrawSVG), React, performance. For sites with scroll storytelling or already on GSAP. It recommends GSAP whenever no library is named, so leave it out of projects on Motion. GSAP itself is free under GreenSock's own licence, not open source.",
-      "category": "motion"
-    },
-    {
-      "name": "motion-techniques",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/mengto/skills.git",
-        "path": "agent-skills",
-        "sha": "07274a3b3dba5f6a311186ddaf65765d94f78cec"
-      },
-      "skills": [
-        "./web-design/masked-reveal",
-        "./web-design/scroll-progress-timeline",
-        "./web-design/scroll-scrubbed-word-reveal",
-        "./web-design/scroll-scrubbed-visual-sequence",
-        "./web-design/horizontal-scroll-scenes",
-        "./web-design/progressive-blur",
-        "./web-design/reveal-hover-effect",
-        "./codex/optimize-web-animations"
-      ],
-      "description": "Eight of Meng To's motion skills (MIT), each one effect rather than a look: masked word reveals, a scroll progress timeline, scroll-scrubbed word reveals and visual sequences, horizontal scroll scenes, progressive blur, a cursor reveal between two images, and a pass that pauses offscreen animation and finds leaks. Each covers reduced motion and cleanup. The download is Meng's whole skills folder, about 135 MB, since these sit in two of its folders.",
       "category": "motion"
     },
     {
@@ -141,8 +142,8 @@
     {
       "name": "hyperframes",
       "source": {
-        "source": "github",
-        "repo": "heygen-com/hyperframes",
+        "source": "url",
+        "url": "https://github.com/heygen-com/hyperframes.git",
         "sha": "cda84222aa12716f2ceb92b45629487be81a0601"
       },
       "description": "HeyGen's HyperFrames 0.9.30 (Apache-2.0): HTML compositions rendered to MP4, with captions, transitions, local voiceover and website capture. For whole case-study films. Needs git-lfs to install (about 400 MB), Node 22 and FFmpeg. Set HYPERFRAMES_NO_TELEMETRY=1; its reverse-any-video and style-sampling skills are paid.",
