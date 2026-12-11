@@ -1,0 +1,4 @@
+# One project per line: its absolute path, then optional extra plugins after a tab.
+# Copy this file to projects.txt (kept out of Git).
+/Users/you/dev/client-app
+/Users/you/dev/client-site	illustration

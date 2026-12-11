@@ -49,10 +49,15 @@
         "sha": "07274a3b3dba5f6a311186ddaf65765d94f78cec"
       },
       "skills": [
-        "./video-to-superprompt",
         "./audit-reference-originality"
       ],
-      "description": "Two of Meng To's skills (MIT) for working from references: video-to-superprompt turns a screen recording into a section-by-section build prompt (needs ffmpeg), and audit-reference-originality compares a build with its references for copied text, files, numbers, imagery and motion, each red flag citing both sides, with a read-only inventory script.",
+      "description": "Meng To's audit-reference-originality (MIT): compares a build with the references it drew on and flags copied text, files, numbers, imagery and motion, each red flag citing both sides, with a read-only inventory script. The last step of reference-research.",
+      "category": "design"
+    },
+    {
+      "name": "reference-research",
+      "source": "./plugins/reference-research",
+      "description": "Omelette's own skill for the references step: picks where to look by the kind of surface (Mobbin for product UI, curated galleries for marketing sites), shows references one at a time for a yes or no, asks before every Mobbin search, and ends with audit-reference-originality once something is built.",
       "category": "design"
     },
     {
@@ -63,7 +68,23 @@
         "sha": "a81dbca07f2217b7103e510c0f13f8d5b017afc9"
       },
       "strict": false,
-      "description": "Emil Kowalski's design-engineering skills: animate, review-animations, break-ui (worst-case data), prototype (variants behind a picker), mobile-native. The repo's whole skills folder loads, including a few platform skills (Expo, Swift).",
+      "skills": [
+        "./skills/animate",
+        "./skills/animation-performance",
+        "./skills/animation-vocabulary",
+        "./skills/apple-design",
+        "./skills/ask-sonner",
+        "./skills/break-ui",
+        "./skills/emil-design-eng",
+        "./skills/find-animation-opportunities",
+        "./skills/improve-animations",
+        "./skills/mobile-native",
+        "./skills/pick-ui-library",
+        "./skills/prototype",
+        "./skills/remove-animations",
+        "./skills/review-animations"
+      ],
+      "description": "Emil Kowalski's design-engineering skills (MIT), 14 of 16: animate, review-animations, improve-animations, animation-performance, find and remove animations, apple-design, mobile-native, break-ui (worst-case data), prototype (variants behind a picker), pick-ui-library, ask-sonner. Left out: write-swift and animate-expo, since no project is native.",
       "category": "motion"
     },
     {
@@ -74,27 +95,6 @@
         "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760"
       },
       "description": "GreenSock's official GSAP skills (MIT): core, timelines, ScrollTrigger, plugins (SplitText, MorphSVG, Flip, DrawSVG), React, performance. For sites with scroll storytelling or already on GSAP. It recommends GSAP whenever no library is named, so leave it out of projects on Motion. GSAP itself is free under GreenSock's own licence, not open source.",
-      "category": "motion"
-    },
-    {
-      "name": "motion-techniques",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/mengto/skills.git",
-        "path": "agent-skills",
-        "sha": "07274a3b3dba5f6a311186ddaf65765d94f78cec"
-      },
-      "skills": [
-        "./web-design/masked-reveal",
-        "./web-design/scroll-progress-timeline",
-        "./web-design/scroll-scrubbed-word-reveal",
-        "./web-design/scroll-scrubbed-visual-sequence",
-        "./web-design/horizontal-scroll-scenes",
-        "./web-design/progressive-blur",
-        "./web-design/reveal-hover-effect",
-        "./codex/optimize-web-animations"
-      ],
-      "description": "Eight of Meng To's motion skills (MIT), each one effect rather than a look: masked word reveals, a scroll progress timeline, scroll-scrubbed word reveals and visual sequences, horizontal scroll scenes, progressive blur, a cursor reveal between two images, and a pass that pauses offscreen animation and finds leaks. Each covers reduced motion and cleanup. The download is Meng's whole skills folder, about 135 MB, since these sit in two of its folders.",
       "category": "motion"
     },
     {
