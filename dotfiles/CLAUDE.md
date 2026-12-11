@@ -56,6 +56,8 @@ one gets applied too narrowly or too broadly.
   for that job one at a time for a yes or no (the project's references doc, else Mobbin's `search_screens` and
   `search_flows`); only then let `/impeccable shape` deal layouts, built from the yeses. When I steer away from what
   you showed, go back to references, never to layouts you draw yourself.
+- **Ask before every Mobbin search**, in every project: say what you want to search for and wait for my yes
+  (2026-11-16). This includes the design-pass step that says to pull Mobbin references.
 - **Rich text runs on a library** (Tiptap), never a hand-rolled contentEditable.
 - **Look at what the change produced**: most of my corrections are second-order effects in the region beside the
   one you meant to change.
