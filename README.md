@@ -12,7 +12,7 @@ Four shelves. Design goes in every product; Motion, Illustration and Video go in
 | [frontend-design](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design) (Anthropic) | Commits to an aesthetic direction and a real type pairing before any code. Installed for the whole machine, for sessions outside a project, and switched off in projects, where Impeccable sets direction | `a7ba5b9` |
 | [Impeccable](https://github.com/pbakaus/impeccable) (Paul Bakaus) | Commands run on a narrow target: `/impeccable critique the pricing cards`, `audit`, `polish`, `bolder`, `quieter`, `typeset`, `layout`, `animate`. A detector with 62 rules and no model behind it. A hook that leaves notes after UI edits and never blocks | 4.8.2, `4ae73c5` |
 | [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (Google Chrome) | What the web platform now does natively. The pin covers the skill only: its search runs `npx modern-web-guidance@latest`, so the guides it returns are whatever Google last published | `4f2b13e` |
-| [Reference research](plugins/reference-research) (Omelette) | `find-references`: the references step below, with where to look for each kind of surface. `high-craft`: the bar, in three passes: answer first, draw from the real thing, take away | this repo |
+| [Reference research](plugins/reference-research) (Omelette) | `find-references`: the references step below, with where to look for each kind of surface. `high-craft`: how to reach a top studio's level: one outstanding piece studied at full size, a picture made for real (a 3D render starter is included), and the new work fixed beside it until the gap closes | this repo |
 | [References](https://github.com/mengto/skills/tree/main/agent-skills/codex) (Meng To) | `audit-reference-originality` compares the build with its references and flags copied text, files, numbers, imagery and motion, citing both sides | `07274a3` |
 
 **Motion**
@@ -55,7 +55,8 @@ machine with `claude mcp add --transport http --scope user mobbin https://api.mo
   3. Only then run `/impeccable shape`, build the layouts it deals from those references, and show them as mocks on one
      page, each naming its reference. Impeccable's surface round
      otherwise lists layouts from the model's own knowledge.
-     The mocks go through `high-craft`: the answer first, the drawing from the real thing, then what to take away.
+     For a surface that should look high-end, `high-craft` takes one of those references as the lead, sets the mock
+     beside it at the same scale and closes the gaps before the designer sees either.
   4. Once built, check the result against its references with `audit-reference-originality`.
 
   When the designer steers away from what was shown, go back to step 2, never to hand-drawn alternates. Show the

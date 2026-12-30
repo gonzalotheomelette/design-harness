@@ -1,70 +1,66 @@
 ---
 name: high-craft
-description: The bar for work that should look like a top studio made it, and the three passes that get it there. Use when building or reworking any surface that is meant to be seen as high craft (a new screen, a dashboard, a hero, an end page, an empty state, a widget), when drawing any object or illustration in code, and whenever work is called basic, flat, generic, vanilla or AI slop. Read it after the references are chosen and before the first layout.
+description: The way of working for surfaces that should look like a top studio made them. Take one outstanding piece, study it at full size, design to its level, and keep fixing yours beside it until the gap closes. Use when building or reworking any surface meant to be seen as high craft (a new screen, a dashboard, a hero, an end page, an empty state, a widget), when a surface needs a picture or an illustrated object, and whenever work is called basic, flat, generic, vanilla or AI slop. Read it after the references are gathered and before the first layout.
 ---
 
 # High craft
 
-A strong idea is not enough. The usual failure is a striking picture that does not help the person, drawn a little
-crudely, with nothing taken away at the end. Three passes, one for each. Where a project has its own design rules,
-they set the look, and these passes work inside it.
+Rules do not make taste. A page of them, followed well, still gives work that is correct and forgettable. What closes
+the gap is one real piece, open at full size, with yours next to it. Where a project has its own design rules they set
+the look, and this is how you reach the level inside it.
 
-## 1. Answer first, then the picture
+## 1. Pick one lead reference
 
-- Write the question the person arrives with, and its answer as they would say it aloud ("You'll make it", "Order the
-  Chablis today"). That answer is the first thing read. A count, a label or a date they already know is not an answer,
-  and neither is a figure they still have to work out.
-- **Never build the answer on a fact the product does not have.** If it needs one, say which.
-- Choose one signature: a single drawn thing that carries the data. It earns its size when removing it would lose
-  information. Give each part ink by how much it matters to the job, not by how well it draws.
-- **The signature speaks.** Its important parts are named on it, or read at once without hover, and it is how you open
-  the detail.
-- What the person came to do is on the first screen, in order of urgency. One main action. Five equal buttons mean
-  nobody decided.
-- **Urgency shows before anything is read.** Someone waiting now and something due tonight must not look alike. What is
-  stuck or going wrong is the second loudest thing, never the smallest row at the bottom.
-- **Spend loudness once.** One block of strong colour for the most urgent thing. Everything after it is ranked by size,
-  place and space, not by another colour. Four coloured blocks all shout, and nothing rests on a screen used all day.
-- **The next act sits beside the thing it acts on**, quietly, for everything that is waiting on the person.
-- **Opening something earns the press**: the steps, the sentence to tell the customer, the way to change it. A bigger
-  copy of the same picture is not a detail view.
+- **One, not a mood board.** From the curated galleries, for the kind of thing the surface does: a control that
+  changes a picture, a live state, many small units. Several references averaged together give the generic look back.
+- Open the piece itself at full size and use it. A thumbnail shows a mood and hides the work.
+- Write down, in figures where you can: how many type sizes and weights, how many greys, where the one accent is
+  spent, how much of the frame the picture takes, the margins, what is drawn in full detail and what is left bare.
+  Then the idea in one sentence ("dragging the time moves the sun across the seats").
+- Keep a screenshot of it. You need it in step 4.
 
-## 2. Draw it from the real thing
+Take its level, its proportions and its restraint. The subject, the content, the idea's use and every asset are your own.
 
-Look at three or more real pictures of the object before drawing it (search for photographs or technical drawings of
-that object, not for interfaces). Write down what makes it that object and no other: its proportions, where the
-outline changes, what overlaps what. Then:
+## 2. Find the one idea
 
-- **Silhouette first.** Fill it with one flat colour. If it is not recognisable, no shading will save it.
-- **One specific thing, not the category.** This ferry, with its ramp and wheelhouse, not "a boat".
-- **Vary the line.** One even thick outline all round reads as an icon. Weight goes where there is shadow or an edge
-  in front.
-- **Material from colour, not shine.** Shade with the object's own hue, darker and lighter, from one side. The same
-  white highlight on every copy, a glow, or a blurred coloured shadow is what makes it look like a sticker or a marble.
-- **Objects touch what they stand on**, and repeated ones are not identical.
-- One drawing manner for the whole surface. If you cannot draw it well at that size, draw it smaller, crop it, or let
-  type carry the surface. Plain and finished beats ambitious and crude.
+- Write the question the person arrives with and its answer as they would say it aloud ("Pour the Savennières when the
+  Grüner runs out"). That sentence leads. **Never build it on a fact the product does not have**; if it needs one, label it.
+- One picture that carries the data, and one control that changes it. If removing the picture loses no information, it
+  is decoration. Its parts are named on it, and pressing one opens the detail.
+- Everything else stays quiet: about three type sizes, one family, two greys, one accent used only for what matters now.
+- What the person came to do is on the first screen, in order of urgency, with one main action. The next act sits
+  beside each thing that is waiting on them. Opening something gives them a way to change it.
 
-## 3. Take away
+## 3. Make the picture for real
 
-Look at the rendered screen, then at each quarter of it enlarged. Remove or fix until none of these is true:
+The picture is most of what people judge, so prove it before any layout.
 
-- A fact is said twice. Keep the better one.
-- Something is there to fill space. Empty space is better.
-- A line, texture or shape runs through or behind words.
-- Everything is medium: sizes close together, everything semibold. Push the largest further from the rest and make
-  the rest quieter.
-- The lower half, or the second state, falls back to an ordinary template. Carry the idea through, or shorten the page.
-- The accent colour appears for decoration.
-- Edges that nearly line up, gaps that nearly match, figures whose digits shift. Measure them.
+- **Do not draw realistic objects in SVG or CSS.** They come out as clip art, however carefully shaded. Use the
+  product's own photographs, or render the object: [render/README.md](render/README.md) is a working setup that needs
+  nothing installed beyond a Chromium browser and `puppeteer-core`.
+- Look at photographs of the real object first, for its proportions and how light falls on it.
+- Set the test render beside the lead reference. If it does not hold up, change it now: crop it, choose a simpler
+  object, or let type carry the surface. Plain and finished beats ambitious and crude.
+- Render each state the control can reach, so shadows stay true. Pasting objects over an empty scene shows seams.
+- A project with its own illustration style keeps it. This step is for a surface that has none.
 
-**Then put back what went too far.** Cover the brief and read the screen cold: every chart, picture and group must say
-what it is and why it is there. A drawing with no name on it is a puzzle, and a problem shown with no way to act on it
-is only worry. A short label is not clutter.
+## 4. Put yours beside it
 
-**Compose the phone on its own.** Stacking the desktop's pieces makes a long scroll with one item per screen. Decide again
-what the first phone screen answers.
+Crop both to the same scale, side by side in one image, and look. Name the three widest gaps, fix them, look again.
+Stop when you would not mind the two being shown together. Compare the picture, the type, the spacing and the amount
+on the page, one at a time. Then look at your own screen enlarged, quarter by quarter:
 
-Then ask of the whole screen: could it be another product's with the name changed? If so, go back to pass 1.
+- Something is said twice, or is there to fill space. Remove it.
+- Small charts, tints, badges and boxes that no decision depends on. Remove them.
+- Edges that nearly line up, light or colour spilling past its frame, words that touch, figures that shift.
+- The part below the picture, the second state or the quiet state falls back to an ordinary template.
 
-Watch every movement play from start to end, not only its last frame.
+**Then every state and width.** Laptop, tablet and phone, each opened item, the quiet day, and the control driven from
+one end to the other. Compose the phone on its own: stacking the desktop makes a long scroll. Last, cover the brief
+and read it cold: a picture with no name on it is a puzzle.
+
+## 5. Show the pair
+
+The designer sees the reference and yours side by side, with yours working, and says whether it is there. Say where it
+still falls short. **Another model's score is not evidence**: reviewers of the same kind agree with each other and miss
+what a person sees at once.

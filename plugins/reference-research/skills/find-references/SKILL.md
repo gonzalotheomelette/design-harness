@@ -74,8 +74,8 @@ draw yourself.
 
 ## 4. Build from them, and say which
 
-Layout work starts from the chosen references (`/impeccable shape` or a prototype), with `high-craft` for the bar and
-its three passes. Show the results as mocks on one
+Layout work starts from the chosen references (`/impeccable shape` or a prototype), with `high-craft` when it
+should look high-end: it takes one reference as the lead and sets the work beside it. Show the results as mocks on one
 comparison page, each saying in plain words which reference it came from and what it took, with your own pick marked.
 Speak product, not process: never name this skill, its steps or any scoring.
 
