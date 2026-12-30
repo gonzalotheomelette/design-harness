@@ -27,23 +27,27 @@ this job. Then search by the kind of surface:
 
 | Kind of surface | Where to look |
 |---|---|
-| Product UI: app screens, flows, settings, lists, forms, dashboards | Mobbin (`search_screens`, `search_flows`) and the live products it surfaces, for how the job works. Then Godly, Land-book, Siteinspire and Awwwards, for the craft: type, composition, colour, illustration, motion |
+| Product UI: app screens, flows, settings, lists, forms, dashboards | Mobbin (`search_screens`, `search_flows`) and the live products it surfaces, for how the job works. Then the four galleries, as the first rule below says, for the craft: type, composition, colour, illustration |
 | Marketing: landing pages, case studies, about pages, pricing | Godly, Land-book, Siteinspire and Awwwards, browsed in the browser, then the live sites |
 | Motion | Live sites, watched in the browser. A still from a gallery cannot show motion |
 | The product's own category | The best-regarded live products in the category, opened directly |
+
+The four galleries are Godly (renamed Recent, at recent.design; its Interface filter shows product UI), Land-book,
+Siteinspire and Awwwards.
 
 Rules for searching:
 
 - **For product UI, a gallery answers how it could look, never how it should work.** The galleries show mostly
   marketing sites. Take structure, density and states from shipped products, and craft from the galleries, inside the
-  product's own look. A surface used many times a day takes little from them; an empty state, a sign-in, a dashboard
-  or an end page can take more. When you show one, say which part of it you would use.
+  product's own look. Always look for an empty state, a sign-in, a dashboard or an end page, even inside a daily
+  tool; for any other surface used many times a day they are optional. When you show one, say which part of it you would use.
 - **Ask before every Mobbin search.** Say what you want to search for and wait for a yes.
 - **Search wide before showing anything.** Use at least two sources and several queries that describe the job, not
   the look ("one call becomes several documents", not "clean SaaS hero"). A shortlist drawn from one query is the
   "superficial search" this step exists to avoid.
 - **Keep only references that do the job.** Each one must answer the job from step 1, and you must be able to say in
-  one line what it does for that job. Drop anything that only sells a mood.
+  one line what it does for that job. Drop anything that only sells a mood. A gallery find for product UI is kept for
+  its craft instead: name the exact part you would use and the state or moment it serves, or drop it.
 - **No source whose terms forbid commercial use** (the Awwwards MCP server, for one). Client work is commercial.
 - One browser job at a time; close what you opened.
 
