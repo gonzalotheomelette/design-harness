@@ -49,12 +49,17 @@ one gets applied too narrowly or too broadly.
 
 - **Read what exists before building**, and reuse the product's own patterns before reaching for outside references.
   A new pattern is fine when it would pay off elsewhere too.
+- **The project's own design rules lead.** Where a project has its own design skill or theme doc, follow its order and
+  its look, and use the outside design skills as steps inside it, because they each claim to go first. Mocks are the
+  first pass of its build step: critique them, show me, and build the real thing from the one I pick.
 - **Never a modal on a modal.** An act started inside a dialog becomes a face of that dialog, with Back.
 - **Long choices are a select with the picked option's detail under it**, not seven choice cards.
 - **New surfaces, charts and illustrations start from references**, because options from your own defaults read as
-  slop. Before any layout: write the job, how often it is done and its states in plain words; show me real references
-  for that job one at a time for a yes or no (`find-references`: the project's references doc, then Mobbin for product
-  UI and curated galleries for marketing pages); only then let `/impeccable shape` deal layouts, built from the yeses.
+  slop. Before any layout: write the job, how often it is done and its states in plain words; gather real references
+  for that job (`find-references`: the project's references doc, then Mobbin for how product UI works, and Godly,
+  Land-book, Siteinspire and Awwwards for its craft and for marketing pages) and choose the best yourself, without
+  asking me to pick; only then let `/impeccable shape` deal layouts, built from them, and show me mocks that name
+  their reference.
   When I steer away from what you showed, go back to references, never to layouts you draw yourself.
 - **Ask before every Mobbin search**, in every project: say what you want to search for and wait for my yes
   (2026-11-16). This includes the design-pass step that says to pull Mobbin references.

@@ -11,8 +11,8 @@ Four shelves. Design goes in every product; Motion, Illustration and Video go in
 |---|---|---|
 | [frontend-design](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design) (Anthropic) | Commits to an aesthetic direction and a real type pairing before any code. Installed for the whole machine, for sessions outside a project, and switched off in projects, where Impeccable sets direction | `a7ba5b9` |
 | [Impeccable](https://github.com/pbakaus/impeccable) (Paul Bakaus) | Commands run on a narrow target: `/impeccable critique the pricing cards`, `audit`, `polish`, `bolder`, `quieter`, `typeset`, `layout`, `animate`. A detector with 62 rules and no model behind it. A hook that leaves notes after UI edits and never blocks | 4.8.2, `4ae73c5` |
-| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (Google Chrome) | What the web platform now does natively | `4f2b13e` |
-| [Reference research](plugins/reference-research) (Omelette) | `find-references`: the references step below, with where to look for each kind of surface | this repo |
+| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (Google Chrome) | What the web platform now does natively. The pin covers the skill only: its search runs `npx modern-web-guidance@latest`, so the guides it returns are whatever Google last published | `4f2b13e` |
+| [Reference research](plugins/reference-research) (Omelette) | `find-references`: the references step below, with where to look for each kind of surface. `high-craft`: how to reach a top studio's level: one outstanding piece studied at full size, a picture made for real (a 3D render starter is included), and the new work fixed beside it until the gap closes | this repo |
 | [References](https://github.com/mengto/skills/tree/main/agent-skills/codex) (Meng To) | `audit-reference-originality` compares the build with its references and flags copied text, files, numbers, imagery and motion, citing both sides | `07274a3` |
 
 **Motion**
@@ -42,18 +42,27 @@ machine with `claude mcp add --transport http --scope user mobbin https://api.mo
 
 ## How work runs
 
+- **The project leads.** Where a project has its own design skill or theme doc, that sets the order of work and the
+  look. The skills here are steps inside it: `find-references` before layouts, Impeccable on narrow targets,
+  modern-web-guidance once building starts (its own text says to run it first; it does not come before the design),
+  Emil's skills when something moves. With no design rules in the project, Impeccable leads.
 - **References first, as a step.** `find-references` carries it out, in this order, for every new surface (a first
   one or one inside an established look):
   1. Write the surface's job, how often it is done, and its states (empty, typical, busiest, error), in plain words.
-  2. Gather real references for that job and show them one at a time for a yes or no: the project's own references
-     doc when it covers the job, then Mobbin for product UI and curated galleries (Godly, Land-book, Siteinspire,
-     Awwwards) for marketing pages.
-  3. Only then run `/impeccable shape`, and build the layouts it deals from the yeses. Impeccable's surface round
+  2. Gather real references for that job and choose the best without asking the designer to pick: the project's own
+     references doc when it covers the job, then Mobbin for how product UI works, and curated galleries (Godly, Land-book,
+     Siteinspire, Awwwards) for its craft and for marketing pages.
+  3. Only then run `/impeccable shape`, build the layouts it deals from those references, and show them as mocks on one
+     page, each naming its reference. Impeccable's surface round
      otherwise lists layouts from the model's own knowledge.
+     For a surface that should look high-end, `high-craft` takes one of those references as the lead, sets the mock
+     beside it at the same scale and closes the gaps before the designer sees either.
   4. Once built, check the result against its references with `audit-reference-originality`.
 
   When the designer steers away from what was shown, go back to step 2, never to hand-drawn alternates. Show the
   result beside its reference. Never invent a new visual language without asking.
+- **With nobody there to answer**, skip Impeccable's decision page and its outside challengers: write the brief from what
+  is known, choose one direction with a reason, and go on. Most of its new-work text is about that page.
 - **Plain product language at every decision.** A choice says what each option is and what it is good and bad at,
   never a skill's vocabulary ("the roll", "dealt", challengers). Sketches go out as live URLs, checked to render in
   the browser they are opened in.
