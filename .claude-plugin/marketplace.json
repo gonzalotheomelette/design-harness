@@ -57,7 +57,7 @@
     {
       "name": "reference-research",
       "source": "./plugins/reference-research",
-      "description": "Omelette's own skill for the references step: picks where to look by the kind of surface (Mobbin for how product UI works, curated galleries for its craft and for marketing sites), chooses the references and names them beside the mocks they led to, asks before every Mobbin search, and ends with audit-reference-originality once something is built.",
+      "description": "Omelette's own two skills. find-references is the references step: picks where to look by the kind of surface (Mobbin for how product UI works, curated galleries for its craft and for marketing sites), chooses the references and names them beside the mocks they led to, asks before every Mobbin search, and ends with audit-reference-originality once something is built. high-craft is the bar for work that should look like a top studio made it: answer first, draw from the real thing, take away.",
       "category": "design"
     },
     {

@@ -40,6 +40,14 @@ Siteinspire and Awwwards.
 
 Rules for searching:
 
+- **Taste comes from the curated galleries, not from Mobbin.** People choose what goes into Godly, Land-book,
+  Siteinspire and Awwwards, so they set the level to reach. Mobbin collects shipped screens without judging them: use
+  it for how a flow works, never as the bar for how good it should look. A Dribbble search is unfiltered too, and most
+  of what it returns is the generic look to avoid: take from it only a piece you would defend against a gallery one.
+- **Search a gallery for the idea, not the industry.** "Wine" or "ferry" returns marketing pages. Look for the kind of
+  thing the surface does: a control that changes a picture, many small units, one figure that matters, a live state.
+- **Open the piece and look closely.** A thumbnail shows a mood. Open it at full size, watch it move, and write down
+  what was done: what is large, what is quiet, where the one colour comes from, what the object shows.
 - **For product UI, a gallery answers how it could look, never how it should work.** The galleries show mostly
   marketing sites. Take structure, density and states from shipped products, and craft from the galleries, inside the
   product's own look. Always look for an empty state, a sign-in, a dashboard or an end page, even inside a daily
@@ -66,7 +74,8 @@ draw yourself.
 
 ## 4. Build from them, and say which
 
-Layout work starts from the chosen references (`/impeccable shape` or a prototype). Show the results as mocks on one
+Layout work starts from the chosen references (`/impeccable shape` or a prototype), with `high-craft` for the bar and
+its three passes. Show the results as mocks on one
 comparison page, each saying in plain words which reference it came from and what it took, with your own pick marked.
 Speak product, not process: never name this skill, its steps or any scoring.
 
