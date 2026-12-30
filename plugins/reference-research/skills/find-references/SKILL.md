@@ -32,6 +32,7 @@ this job. Then search by the kind of surface:
 |---|---|
 | Product UI: app screens, flows, settings, lists, forms, dashboards | Mobbin (`search_screens`, `search_flows`) and the live products it surfaces, for how the job works. Then the four galleries, as the first rule below says, for the craft: type, composition, colour, illustration |
 | Marketing: landing pages, case studies, about pages, pricing | Godly, Land-book, Siteinspire and Awwwards, browsed in the browser, then the live sites |
+| Charts and figures | Data Vis Dispatch (datawrapper.de/blog, weekly), where an editor picks the best charts from the world's newsrooms, then the original piece. The issues' own images are the quick way in; many entries are only links. For charts inside a product, apps known for them, opened directly: Weathergraph puts everything about a day on one time line |
 | Motion | Live sites, watched in the browser. A still from a gallery cannot show motion |
 | The product's own category | The best-regarded live products in the category, opened directly |
 

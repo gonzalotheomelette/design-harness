@@ -36,3 +36,5 @@ What took the longest to find:
 - **Objects that move between places in a list** are rendered one by one with the same camera, light and shelf, on a
   plain background, then cut out with their shadow.
 - Check the crop edges: cut a state exactly at the inner edge of its compartment, or feather the join.
+- **When the state is light** (rooms lit, a lamp on, a battery level), render each light alone on black and add them
+  together in the page. A dozen renders then give every state, with no seams.
