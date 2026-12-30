@@ -1,6 +1,6 @@
 {
   "name": "reference-research",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Omelette's references step: where to look for each kind of surface, how to show references for a yes or no, and the originality check once something is built.",
   "author": {
     "name": "Gonzalo Hernandez",

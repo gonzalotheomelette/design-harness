@@ -57,7 +57,7 @@
     {
       "name": "reference-research",
       "source": "./plugins/reference-research",
-      "description": "Omelette's own skill for the references step: picks where to look by the kind of surface (Mobbin for product UI, curated galleries for marketing sites), shows references one at a time for a yes or no, asks before every Mobbin search, and ends with audit-reference-originality once something is built.",
+      "description": "Omelette's own skill for the references step: picks where to look by the kind of surface (Mobbin for how product UI works, curated galleries for its craft and for marketing sites), shows references one at a time for a yes or no, asks before every Mobbin search, and ends with audit-reference-originality once something is built.",
       "category": "design"
     },
     {

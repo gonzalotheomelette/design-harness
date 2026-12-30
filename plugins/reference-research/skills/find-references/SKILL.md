@@ -27,13 +27,17 @@ this job. Then search by the kind of surface:
 
 | Kind of surface | Where to look |
 |---|---|
-| Product UI: app screens, flows, settings, lists, forms, dashboards | Mobbin (`search_screens`, `search_flows`), then the live products it surfaces |
+| Product UI: app screens, flows, settings, lists, forms, dashboards | Mobbin (`search_screens`, `search_flows`) and the live products it surfaces, for how the job works. Then Godly, Land-book, Siteinspire and Awwwards, for the craft: type, composition, colour, illustration, motion |
 | Marketing: landing pages, case studies, about pages, pricing | Godly, Land-book, Siteinspire and Awwwards, browsed in the browser, then the live sites |
 | Motion | Live sites, watched in the browser. A still from a gallery cannot show motion |
 | The product's own category | The best-regarded live products in the category, opened directly |
 
 Rules for searching:
 
+- **For product UI, a gallery answers how it could look, never how it should work.** The galleries show mostly
+  marketing sites. Take structure, density and states from shipped products, and craft from the galleries, inside the
+  product's own look. A surface used many times a day takes little from them; an empty state, a sign-in, a dashboard
+  or an end page can take more. When you show one, say which part of it you would use.
 - **Ask before every Mobbin search.** Say what you want to search for and wait for a yes.
 - **Search wide before showing anything.** Use at least two sources and several queries that describe the job, not
   the look ("one call becomes several documents", not "clean SaaS hero"). A shortlist drawn from one query is the

@@ -53,8 +53,9 @@ one gets applied too narrowly or too broadly.
 - **Long choices are a select with the picked option's detail under it**, not seven choice cards.
 - **New surfaces, charts and illustrations start from references**, because options from your own defaults read as
   slop. Before any layout: write the job, how often it is done and its states in plain words; show me real references
-  for that job one at a time for a yes or no (`find-references`: the project's references doc, then Mobbin for product
-  UI and curated galleries for marketing pages); only then let `/impeccable shape` deal layouts, built from the yeses.
+  for that job one at a time for a yes or no (`find-references`: the project's references doc, then Mobbin for how
+  product UI works, and Godly, Land-book, Siteinspire and Awwwards for its craft and for marketing pages); only then
+  let `/impeccable shape` deal layouts, built from the yeses.
   When I steer away from what you showed, go back to references, never to layouts you draw yourself.
 - **Ask before every Mobbin search**, in every project: say what you want to search for and wait for my yes
   (2026-11-16). This includes the design-pass step that says to pull Mobbin references.

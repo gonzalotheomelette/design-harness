@@ -46,8 +46,8 @@ machine with `claude mcp add --transport http --scope user mobbin https://api.mo
   one or one inside an established look):
   1. Write the surface's job, how often it is done, and its states (empty, typical, busiest, error), in plain words.
   2. Gather real references for that job and show them one at a time for a yes or no: the project's own references
-     doc when it covers the job, then Mobbin for product UI and curated galleries (Godly, Land-book, Siteinspire,
-     Awwwards) for marketing pages.
+     doc when it covers the job, then Mobbin for how product UI works, and curated galleries (Godly, Land-book,
+     Siteinspire, Awwwards) for its craft and for marketing pages.
   3. Only then run `/impeccable shape`, and build the layouts it deals from the yeses. Impeccable's surface round
      otherwise lists layouts from the model's own knowledge.
   4. Once built, check the result against its references with `audit-reference-originality`.
