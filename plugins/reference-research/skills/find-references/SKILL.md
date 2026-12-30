@@ -1,13 +1,16 @@
 ---
 name: find-references
-description: Gather real references for a new surface before any layout exists, and show them to the designer one at a time for a yes or no. Use before shaping or building any new page, screen, flow, section or component, inside an established look or not, and whenever the designer asks for references, inspiration or examples. Also use when the designer turns references down as weak or asks to look further.
+description: Gather real references for a new surface before any layout exists, choose the ones worth building from, and name them beside the mocks they led to. Use before shaping or building any new page, screen, flow, section or component, inside an established look or not, and whenever the designer asks for references, inspiration or examples. Also use when the designer turns references down as weak or asks to look further.
 ---
 
 # Find references
 
-Layouts come from references the designer said yes to, never from the model's own idea of the category. This skill
-is that step. It ends when the designer has said yes to enough references to build from, and its last act, once the
-surface is built, is checking the build against them.
+Layouts come from real references, never from the model's own idea of the category. This skill is that step. You
+choose the references; the designer judges the mocks built from them. Its last act, once the surface is built, is
+checking the build against them.
+
+Where the project has its own design rules or design skill, those set the order of work and the look, and this skill
+is their references step.
 
 ## 1. Write the job
 
@@ -32,7 +35,7 @@ this job. Then search by the kind of surface:
 | Motion | Live sites, watched in the browser. A still from a gallery cannot show motion |
 | The product's own category | The best-regarded live products in the category, opened directly |
 
-The four galleries are Godly (renamed Recent, at recent.design; its Interface filter shows product UI), Land-book,
+The four galleries are Godly (renamed Recent, at recent.design; press the Interface filter on its home page for product UI), Land-book,
 Siteinspire and Awwwards.
 
 Rules for searching:
@@ -40,9 +43,10 @@ Rules for searching:
 - **For product UI, a gallery answers how it could look, never how it should work.** The galleries show mostly
   marketing sites. Take structure, density and states from shipped products, and craft from the galleries, inside the
   product's own look. Always look for an empty state, a sign-in, a dashboard or an end page, even inside a daily
-  tool; for any other surface used many times a day they are optional. When you show one, say which part of it you would use.
-- **Ask before every Mobbin search.** Say what you want to search for and wait for a yes.
-- **Search wide before showing anything.** Use at least two sources and several queries that describe the job, not
+  tool; for any other surface used many times a day they are optional.
+- **Ask before every Mobbin search.** Say what you want to search for and wait for a yes. With nobody there to answer,
+  skip Mobbin, use the live products instead, and say so when you show the work.
+- **Search wide before choosing anything.** Use at least two sources and several queries that describe the job, not
   the look ("one call becomes several documents", not "clean SaaS hero"). A shortlist drawn from one query is the
   "superficial search" this step exists to avoid.
 - **Keep only references that do the job.** Each one must answer the job from step 1, and you must be able to say in
@@ -51,28 +55,27 @@ Rules for searching:
 - **No source whose terms forbid commercial use** (the Awwwards MCP server, for one). Client work is commercial.
 - One browser job at a time; close what you opened.
 
-## 3. Show them one at a time
+## 3. Choose them
 
-Show each reference on its own, as a live URL, with:
+Pick the references yourself, with product judgment: the few that answer the job best, not every one that is decent.
+Do not ask the designer to choose between references or to approve them one by one, unless they ask to see them first.
 
-- what it does for this job, in one line;
-- what it is not good at, in one line;
-- which state it shows.
+For each one you keep, write down its live URL, what it does for this job, what it is not good at, and which state it
+shows. If none is good enough, go back to step 2 with new sources and new queries. Never fill the gap with layouts you
+draw yourself.
 
-Ask for a yes or a no and wait. Speak product, not process: never name this skill, its steps or any scoring.
-Record every answer, with the date, in the project's references doc, so the next surface starts from what was
-already decided.
+## 4. Build from them, and say which
 
-If the designer calls the set weak, go back to step 2 with new sources and new queries. Never fill the gap with
-layouts you draw yourself.
+Layout work starts from the chosen references (`/impeccable shape` or a prototype). Show the results as mocks on one
+comparison page, each saying in plain words which reference it came from and what it took, with your own pick marked.
+Speak product, not process: never name this skill, its steps or any scoring.
 
-## 4. Hand over the yeses
-
-Layout work starts from the yeses (`/impeccable shape` or a prototype), and every layout says which reference it
-came from. When the designer steers away from a layout, come back here, not to a new drawing.
+Record the designer's answer to each mock, with the date and the reference behind it, in the project's references doc,
+so the next surface starts from what was already decided. When the designer steers away, come back to step 2, not to a
+new drawing.
 
 ## 5. Check the build
 
-Once the surface is built, run `audit-reference-originality` (the `references` plugin) against the yeses it drew on,
-and show the result beside the references. Copied text, imagery, numbers or motion are fixed before the surface is
+Once the surface is built, run `audit-reference-originality` (the `references` plugin) against the references it
+drew on, and show the result beside them. Copied text, imagery, numbers or motion are fixed before the surface is
 shown as done.
