@@ -1,6 +1,6 @@
 {
   "name": "reference-research",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Omelette's references step and its bar for craft: where to look for each kind of surface, how to choose references and name them beside the mocks, one lead reference to work beside until the gap closes, a starter for rendering real-looking objects, and the originality check once something is built.",
   "author": {
     "name": "Gonzalo Hernandez",

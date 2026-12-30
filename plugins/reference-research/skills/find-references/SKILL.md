@@ -44,7 +44,7 @@ Rules for searching:
   Siteinspire and Awwwards, so they set the level to reach. Mobbin collects shipped screens without judging them: use
   it for how a flow works, never as the bar for how good it should look. A Dribbble search is unfiltered too, and most
   of what it returns is the generic look to avoid: take from it only a piece you would defend against a gallery one.
-- **Search a gallery for the idea, not the industry.** "Wine" or "ferry" returns marketing pages. Look for the kind of
+- **Search a gallery for the idea, not the industry.** "Dentist" or "parking" returns marketing pages. Look for the kind of
   thing the surface does: a control that changes a picture, many small units, one figure that matters, a live state.
 - **Open the piece and look closely.** A thumbnail shows a mood. Open it at full size, watch it move, and write down
   what was done: what is large, what is quiet, where the one colour comes from, what the object shows.
@@ -53,10 +53,16 @@ Rules for searching:
   product's own look. Always look for an empty state, a sign-in, a dashboard or an end page, even inside a daily
   tool; for any other surface used many times a day they are optional.
 - **Ask before every Mobbin search.** Say what you want to search for and wait for a yes. With nobody there to answer,
-  skip Mobbin, use the live products instead, and say so when you show the work.
+  skip Mobbin, open at least one live product or its help pages instead, and say so when you show the work.
 - **Search wide before choosing anything.** Use at least two sources and several queries that describe the job, not
   the look ("one call becomes several documents", not "clean SaaS hero"). A shortlist drawn from one query is the
   "superficial search" this step exists to avoid.
+- **Match how often it is used.** A piece admired as a one-off widget is the wrong lead for a list open all day. For a
+  frequent tool, lead with something dense that is calm: a schedule, a departures board, a ledger, an instrument. The
+  galleries hold few of these, so look at the index and archive pages of the sites they list, and at real boards and
+  timetables. Take states and actions from a live product, since such a page has none.
+- **The first striking piece is the one every search finds.** Compare at least three real candidates, opened at full
+  size, from different sources before choosing the lead, and do not lead with one this designer has already been shown.
 - **Keep only references that do the job.** Each one must answer the job from step 1, and you must be able to say in
   one line what it does for that job. Drop anything that only sells a mood. A gallery find for product UI is kept for
   its craft instead: name the exact part you would use and the state or moment it serves, or drop it.

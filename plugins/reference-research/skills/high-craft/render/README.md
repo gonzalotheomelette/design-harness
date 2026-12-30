@@ -31,4 +31,8 @@ What took the longest to find:
 - Leave more room between objects than looks right in the code. They swell towards the edges of the frame.
 - One render at a time: each uses the whole graphics chip. A 3200 pixel frame at 130 samples took about 90 seconds on
   an M3 Pro.
-- Check the crop edges: cut a state exactly at the inner edge of its compartment, or its light spills onto the frame.
+- **Light does more for a picture than any material**, so decide it first, from the place the object lives in.
+- **Throw the first render away.** In a cold browser some materials come out black.
+- **Objects that move between places in a list** are rendered one by one with the same camera, light and shelf, on a
+  plain background, then cut out with their shadow.
+- Check the crop edges: cut a state exactly at the inner edge of its compartment, or feather the join.
